@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="MD5Hasher/MD5Hasher.vcxproj" Id="ebdd869a-f66a-451b-b959-5543f275aa5b" />
+</Solution>
